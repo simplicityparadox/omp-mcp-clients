@@ -1,0 +1,8 @@
+{
+  "client_id": "https://simplicityparadox.github.io/omp-mcp-clients/client-metadata.json",
+  "client_name": "omp",
+  "redirect_uris": ["http://localhost/callback", "http://127.0.0.1/callback", "http://localhost:39117/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
